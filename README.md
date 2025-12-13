@@ -1,5 +1,5 @@
 # PDF-Analyzer
-## Introduccion
+## Introduction:
 PDF file analyzer, allows you to:
 - Count words
 - Generate CSV files
