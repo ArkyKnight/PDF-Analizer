@@ -57,7 +57,7 @@ Grafica de la palabra ingresada y su frecuencia en cada una de las paginas.
 
 ## Interfaz Lector Principal:
 
-<img width="1219" height="788" alt="image" src="https://github.com/user-attachments/assets/fd906c8f-bd64-47d2-8764-7ee2d5be5172" />
+<img width="1219" height="788" alt="image" src="https://github.com/user-attachments/assets/370bd432-1679-4d8e-966d-559b7ce5d4b9" />
 
 ## Interfaz Secundaria generador de graficas:
 <p align="center">
