@@ -67,6 +67,10 @@ Grafica de la palabra ingresada y su frecuencia en cada una de las paginas.
 <img width="413" height="204" alt="image" src="https://github.com/user-attachments/assets/64c10384-a8f6-4b1a-bc3d-3ef63691a2ed" />
 </p>
 
+## Ejemplo de graficas:
+
+<img width="1502" height="861" alt="image" src="https://github.com/user-attachments/assets/b639beb4-1da6-4538-abbb-1ea1bf2ec249" />
+
 
 
 
